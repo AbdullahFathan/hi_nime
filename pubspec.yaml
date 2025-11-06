@@ -1,0 +1,31 @@
+name: hi_nime
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  bloc: ^9.1.0
+  freezed: ^3.2.3
+  retrofit: ^4.9.0
+  json_annotation: ^4.9.0
+  dio: ^5.9.0
+  hive: ^2.2.3
+  go_router: ^16.3.0
+  get_it: ^9.0.5
+  fpdart: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  retrofit_generator: ^10.1.2
+  build_runner: ^2.10.1
+  json_serializable: ^6.11.1
+
+flutter:
+  uses-material-design: true

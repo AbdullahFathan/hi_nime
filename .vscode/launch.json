@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    // ========================================
+    // Konfigurasi Standar (Tanpa Flavor)
+    // ========================================
+    {
+      "name": "hi_nime (Debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "hi_nime (Profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "hi_nime (Release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "release"
+    }
+  ]
+}
